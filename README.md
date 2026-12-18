@@ -37,7 +37,6 @@ Cada ejercicio tiene corrección inmediata, pista opcional y resolución paso a 
 
 **Seguimiento:** el avance se guarda en el navegador. El botón «Copiar mi resultado» genera un resumen por tandas (resueltos, intentos y ejercicios hechos con ayuda) para enviarlo al profesor.
 
-Contenidos basados en *Matemáticas 4.º ESO B*, Anaya (Operación Mundo), unidad 3.
 
 ---
 
